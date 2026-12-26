@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ml"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Noto Serif Malayalam';font-weight:700;src:url('assets/fonts/noto-serif-malayalam-malayalam-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Noto Sans Malayalam';font-weight:700;src:url('assets/fonts/noto-sans-malayalam-malayalam-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Noto Sans Malayalam';font-weight:500;src:url('assets/fonts/noto-sans-malayalam-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-weight:600;src:url('assets/fonts/cormorant-garamond-latin-600-normal.woff2') format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#070C18}
+#bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#1B2640 0%,#070C18 70%)}
+.vwrap{position:absolute;left:0;top:500px;width:1080px;height:1080px;overflow:hidden;border-top:6px solid #E3AE4E;border-bottom:6px solid #E3AE4E}
+.vwrap .inner{position:absolute;inset:0;transform-origin:50% 50%}
+.vwrap video{position:absolute;left:-420px;top:0;width:1920px;height:1080px;object-fit:cover}
+.top{position:absolute;left:70px;right:170px;top:255px;height:230px;display:flex;align-items:center;justify-content:center;text-align:center}
+.top span{display:block;font-family:'Noto Serif Malayalam',serif;font-weight:700;font-size:60px;line-height:1.35;color:#F6D58E;
+  text-shadow:5px 6px 0 #000}
+.sub{position:absolute;left:70px;right:170px;top:530px;text-align:center}
+.sub span{display:inline-block;max-width:840px;padding:10px 22px 12px;font-family:'Noto Sans Malayalam',sans-serif;font-weight:500;
+  font-size:40px;line-height:1.3;color:#F3E6CC;background:rgba(5,8,15,.62);border-radius:8px}
+#endcard{position:absolute;inset:0;background:#05080F;overflow:hidden}
+#end-q{font-family:'Noto Sans Malayalam',sans-serif;font-weight:700;font-size:50px;color:#fff;line-height:1.4;margin-bottom:40px}
+#end-title{font-family:'Noto Serif Malayalam',serif;font-weight:700;font-size:78px;color:#F6D58E;line-height:1.35}
+#end-rule{width:420px;height:8px;background:#C8352C;margin:26px auto 40px}
+#end-cta{font-family:'Noto Sans Malayalam',sans-serif;font-weight:700;font-size:48px;color:#F3E6CC;line-height:1.4}
+#end-bg{position:absolute;inset:0;background:url('assets/cover.jpg') center 60%/cover;opacity:.3}
+#end-shade{position:absolute;inset:0;background:linear-gradient(#05080Fcc,#05080F66 45%,#05080Fdd)}
+#end-box{position:absolute;inset:0;padding:0 170px 300px 70px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#end-btns{display:flex;gap:28px;margin-top:46px}
+.btn{display:flex;align-items:center;gap:14px;padding:22px 40px;border-radius:60px;font-family:'Noto Sans Malayalam',sans-serif;font-weight:700;font-size:40px;letter-spacing:.04em;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+#b-sub{background:#D62B22}
+#b-fol{background:linear-gradient(90deg,#B8327E,#E3AE4E)}
+#end-en{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:46px;color:#F6D58E;margin-top:26px;letter-spacing:.02em}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0.0" data-duration="43.0" data-width="1080" data-height="1920">
+<div id="bg"></div>
+<div id="w-hook" class="vwrap"><div class="inner"><video id="v-hook" src="assets/clips/hook.mp4" class="clip src" data-start="0" data-duration="4.7" data-track-index="2" playsinline data-has-audio="true"></video></div></div>
+<div id="w-call" class="vwrap"><div class="inner"><video id="v-call" src="assets/clips/call.mp4" class="clip src" data-start="4.7" data-duration="12.2" data-track-index="2" playsinline data-has-audio="true"></video></div></div>
+<div id="w-wedding" class="vwrap"><div class="inner"><video id="v-wedding" src="assets/clips/wedding.mp4" class="clip src" data-start="16.9" data-duration="13.2" data-track-index="2" playsinline data-has-audio="true"></video></div></div>
+<div id="w-adhan" class="vwrap"><div class="inner"><video id="v-adhan" src="assets/clips/adhan.mp4" class="clip src" data-start="30.1" data-duration="8.3" data-track-index="2" playsinline data-has-audio="true"></video></div></div>
+<div id="t-hook" class="clip top" data-start="0" data-duration="4.7" data-track-index="3"><span id="t-hook-s">അതിഥികൾ<br>മനുഷ്യരായിരുന്നില്ല…</span></div>
+<div id="t-call" class="clip top" data-start="4.85" data-duration="11.9" data-track-index="3"><span id="t-call-s">കുവൈത്ത്, തൊണ്ണൂറുകൾ</span></div>
+<div id="t-wedding" class="clip top" data-start="17.05" data-duration="12.9" data-track-index="3"><span id="t-wedding-s">ആളൊഴിഞ്ഞ ഒരു വീട്ടിലെ<br>കല്യാണം</span></div>
+<div id="t-adhan" class="clip top" data-start="30.25" data-duration="8.0" data-track-index="3"><span id="t-adhan-s">സുബ്ഹി ബാങ്ക്<br>മുഴങ്ങിയപ്പോൾ…</span></div>
+<div id="s0" class="clip sub" data-start="0.97" data-duration="2.56" data-track-index="4"><span id="s0-s">Hooves.</span></div>
+<div id="s1" class="clip sub" data-start="5.17" data-duration="3.18" data-track-index="4"><span id="s1-s">One day, the phone rang.</span></div>
+<div id="s2" class="clip sub" data-start="8.5" data-duration="2.83" data-track-index="4"><span id="s2-s">A woman's voice.</span></div>
+<div id="s3" class="clip sub" data-start="11.48" data-duration="5.33" data-track-index="4"><span id="s3-s">A wedding in a wealthy family. That very night.</span></div>
+<div id="s4" class="clip sub" data-start="18.39" data-duration="4.68" data-track-index="4"><span id="s4-s">Inside, a hall shining like gold.</span></div>
+<div id="s5" class="clip sub" data-start="23.22" data-duration="6.9" data-track-index="4"><span id="s5-s">Guests in costly clothes. In the middle, a breathtaking bride.</span></div>
+<div id="s6" class="clip sub" data-start="30.79" data-duration="7.05" data-track-index="4"><span id="s6-s">In that moment, the music stopped. The lights went out.</span></div>
+<div id="endcard" class="clip" data-start="38.4" data-duration="4.6" data-track-index="1" data-layout-allow-overlap>
+  <div id="end-bg"></div><div id="end-shade"></div>
+  <div id="end-box">
+  <div id="end-q">അടുത്തത് എന്ത് സംഭവിച്ചു?</div>
+  <div id="end-title">ജിന്നുകളുടെ കല്യാണം</div><div id="end-rule"></div>
+  <div id="end-cta">മുഴുവൻ കഥ കാണാൻ<br>ഞങ്ങളുടെ ചാനലിലും<br>പേജിലും വരൂ</div>
+  <div id="end-en">Full story on our channel &amp; page</div>
+  <div id="end-btns">
+    <div id="b-sub" class="btn"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M9 5 L29 17 L9 29 Z" fill="#fff"/></svg>SUBSCRIBE</div>
+    <div id="b-fol" class="btn"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M17 4 V30 M4 17 H30" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg>FOLLOW</div>
+  </div>
+  </div>
+</div>
+<audio id="a-hit" class="clip" src="assets/darbuka.mp3" data-start="38.4" data-duration="1.8" data-media-start="0.6" data-volume="0.8" data-track-index="6"></audio>
+<audio id="a-whoosh" class="clip" src="assets/whoosh.mp3" data-start="38.0" data-duration="3" data-volume="0.6" data-track-index="7"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({paused:true});
+tl.fromTo("#w-hook .inner",{scale:1.0},{scale:1.08,duration:4.7,ease:"power1.out"},0);
+tl.fromTo("#w-call .inner",{scale:1.0},{scale:1.06,duration:12.2,ease:"power1.inOut"},5.2);
+tl.fromTo("#w-wedding .inner",{scale:1.0},{scale:1.06,duration:13.2,ease:"power1.inOut"},17.4);
+tl.fromTo("#w-adhan .inner",{scale:1.0},{scale:1.06,duration:8.3,ease:"power1.inOut"},30.6);
+
+tl.fromTo("#t-call-s",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.7,ease:"power2.out"},5.35);
+tl.fromTo("#t-wedding-s",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.7,ease:"power2.out"},17.55);
+tl.fromTo("#t-adhan-s",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.7,ease:"power2.out"},30.75);
+tl.fromTo("#s0-s",{opacity:0},{opacity:1,duration:0.12},0.97);
+tl.fromTo("#s1-s",{opacity:0},{opacity:1,duration:0.12},5.67);
+tl.fromTo("#s2-s",{opacity:0},{opacity:1,duration:0.12},9.0);
+tl.fromTo("#s3-s",{opacity:0},{opacity:1,duration:0.12},11.98);
+tl.fromTo("#s4-s",{opacity:0},{opacity:1,duration:0.12},18.89);
+tl.fromTo("#s5-s",{opacity:0},{opacity:1,duration:0.12},23.72);
+tl.fromTo("#s6-s",{opacity:0},{opacity:1,duration:0.12},31.29);
+tl.fromTo("#end-bg",{scale:1.0},{scale:1.08,duration:4.6,ease:"none"},38.4);
+tl.fromTo("#end-q",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.5,ease:"power2.out"},38.6);
+tl.fromTo("#end-title",{opacity:0,y:30},{opacity:1,y:0,duration:0.7,ease:"expo.out"},39.1);
+tl.fromTo("#end-rule",{scaleX:0},{scaleX:1,duration:0.5,ease:"power2.out"},39.4);
+tl.fromTo("#end-cta",{opacity:0,y:20},{opacity:1,y:0,duration:0.4,ease:"power2.out"},39.7);
+tl.fromTo("#end-en",{opacity:0},{opacity:1,duration:0.4},40.0);
+tl.fromTo("#b-sub",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:0.45,ease:"back.out(2)"},40.3);
+tl.fromTo("#b-fol",{opacity:0,scale:0.6},{opacity:1,scale:1,duration:0.45,ease:"back.out(2)"},40.5);
+tl.to("#b-sub",{scale:1.08,duration:0.3,ease:"sine.inOut",repeat:3,yoyo:true},41.1);
+tl.to("#b-fol",{scale:1.08,duration:0.3,ease:"sine.inOut",repeat:3,yoyo:true},41.4);
+tl.set({},{},43.0);
+window.__timelines["main"] = tl;
+</script>
+</body></html>

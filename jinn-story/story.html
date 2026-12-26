@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Serif';font-weight:700;src:url('fonts/noto-serif-malayalam-malayalam-700-normal.woff2')}
+@font-face{font-family:'Sans';font-weight:700;src:url('fonts/noto-sans-malayalam-malayalam-700-normal.woff2')}
+@font-face{font-family:'Sans';font-weight:700;src:url('fonts/noto-sans-malayalam-latin-700-normal.woff2');unicode-range:U+0000-024F}
+@font-face{font-family:'Corm';font-weight:600;src:url('fonts/cormorant-garamond-latin-600-normal.woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#05080F;position:relative}
+#art{position:absolute;left:233px;top:540px;width:614px;height:771px;background:url('art.jpg') center/cover;
+  -webkit-mask-image:linear-gradient(transparent 0,#000 10%,#000 85%,transparent 100%),linear-gradient(90deg,transparent 0,#000 12%,#000 88%,transparent 100%);-webkit-mask-composite:source-in}
+#glow{position:absolute;left:0;right:0;top:480px;height:900px;background:radial-gradient(ellipse at 50% 40%,rgba(227,174,78,.18),transparent 60%)}
+#kick{position:absolute;top:225px;left:0;right:0;text-align:center;font-family:'Corm';font-weight:600;font-size:38px;letter-spacing:.32em;color:#E3AE4E}
+#q{position:absolute;top:285px;left:60px;right:60px;text-align:center;font-family:'Serif';font-weight:700;font-size:64px;line-height:1.32;color:#fff;text-shadow:0 6px 0 #000,0 0 40px #000}
+#q b{color:#F6D58E}
+#hint{position:absolute;top:1235px;left:80px;right:80px;text-align:center;font-family:'Sans';font-weight:700;font-size:38px;line-height:1.35;color:#F3E6CC;text-shadow:0 3px 0 #000,0 0 24px #000}
+#opts{position:absolute;left:70px;right:70px;top:1345px;display:flex;flex-direction:column;gap:26px}
+.o{display:flex;align-items:center;gap:26px;padding:16px 26px;border-radius:24px;font-family:'Sans';font-weight:700;font-size:46px;color:#fff;box-shadow:0 12px 30px rgba(0,0,0,.7)}
+.o .n{flex:0 0 84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:52px;background:#fff}
+#o1{background:#1F6F5C}#o1 .n{color:#1F6F5C}
+#o2{background:#C8352C}#o2 .n{color:#C8352C}
+#cta{position:absolute;top:1615px;left:0;right:0;text-align:center;font-family:'Sans';font-weight:700;font-size:50px;color:#F6D58E;text-shadow:0 4px 0 #000}
+#cta span{display:inline-block;border-bottom:6px solid #C8352C;padding-bottom:6px}
+</style></head><body>
+<div id="glow"></div><div id="art"></div>
+<div id="kick">THE JINN WEDDING</div>
+<div id="q">ആ രാത്രി <b>നൂറയുടെ സ്ഥാനത്ത്<br>നിങ്ങളായിരുന്നെങ്കിൽ?</b></div>
+<div id="hint">അതിഥിയുടെ വസ്ത്രത്തിനടിയിൽ കുളമ്പുകൾ കണ്ടാൽ…</div>
+<div id="opts">
+ <div id="o1" class="o"><div class="n">1</div>പേടിക്കാതെ പാട്ട് തുടരും</div>
+ <div id="o2" class="o"><div class="n">2</div>എല്ലാം ഇട്ടെറിഞ്ഞ് ഓടും</div>
+</div>
+<div id="cta"><span>കമന്റിൽ 1 or 2 പറയൂ ↓</span></div>
+</body></html>

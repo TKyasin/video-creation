@@ -1,0 +1,301 @@
+[
+ {
+  "id": "sx-wind1",
+  "src": "assets/sfx/wind.mp3",
+  "from": {
+   "scene": "ruin"
+  },
+  "to": {
+   "scene": "kuwait",
+   "edge": "end"
+  },
+  "volume": 0.45,
+  "fade_in": 1.5,
+  "fade_out": 2,
+  "track": 5
+ },
+ {
+  "id": "sx-door",
+  "src": "assets/sfx/door.mp3",
+  "from": {
+   "scene": "ruin",
+   "at": 0.15
+  },
+  "duration": 4,
+  "volume": 0.9,
+  "fade_out": 1
+ },
+ {
+  "id": "sx-whoosh1",
+  "src": "assets/sfx/whoosh.mp3",
+  "from": {
+   "scene": "ruin",
+   "line": 2,
+   "edge": "end",
+   "at": 0.0
+  },
+  "duration": 3,
+  "volume": 0.6
+ },
+ {
+  "id": "sx-bendir1",
+  "src": "assets/sfx/bendir.mp3",
+  "from": {
+   "scene": "noora"
+  },
+  "to": {
+   "scene": "noora",
+   "edge": "end"
+  },
+  "volume": 0.55,
+  "fade_in": 0.8,
+  "fade_out": 1.2,
+  "track": 7
+ },
+ {
+  "id": "sx-clock",
+  "src": "assets/sfx/clock.mp3",
+  "from": {
+   "scene": "call"
+  },
+  "duration": 5.9,
+  "volume": 0.35,
+  "fade_out": 1.5,
+  "track": 5
+ },
+ {
+  "id": "sx-phone",
+  "src": "assets/sfx/phone.mp3",
+  "from": {
+   "scene": "call",
+   "line": 0,
+   "at": -0.25
+  },
+  "to": {
+   "scene": "call",
+   "line": 1,
+   "at": -0.3
+  },
+  "volume": 0.85,
+  "fade_out": 0.15
+ },
+ {
+  "id": "sx-car",
+  "src": "assets/sfx/car.mp3",
+  "from": {
+   "scene": "drive"
+  },
+  "to": {
+   "scene": "drive",
+   "edge": "end"
+  },
+  "volume": 0.55,
+  "fade_in": 1,
+  "fade_out": 1.5,
+  "media_start": 8,
+  "track": 5
+ },
+ {
+  "id": "sx-whoosh2",
+  "src": "assets/sfx/whoosh.mp3",
+  "from": {
+   "scene": "wedding",
+   "at": 0.3
+  },
+  "duration": 3,
+  "volume": 0.7
+ },
+ {
+  "id": "sx-darbuka",
+  "src": "assets/sfx/darbuka-loop.mp3",
+  "from": {
+   "scene": "wedding",
+   "line": 2,
+   "at": 0.85
+  },
+  "to": {
+   "scene": "hooves",
+   "line": 2,
+   "at": -0.9
+  },
+  "volume": 0.6,
+  "fade_out": 0.1,
+  "track": 7
+ },
+ {
+  "id": "sx-heart",
+  "src": "assets/sfx/heartbeat.mp3",
+  "from": {
+   "scene": "hooves",
+   "line": 2,
+   "at": -0.5
+  },
+  "to": {
+   "scene": "whisper",
+   "line": 2
+  },
+  "volume": 0.75,
+  "fade_out": 1,
+  "track": 5
+ },
+ {
+  "id": "sx-bendir2",
+  "src": "assets/sfx/bendir.mp3",
+  "from": {
+   "scene": "whisper",
+   "line": 2,
+   "at": -0.2
+  },
+  "to": {
+   "scene": "adhan",
+   "line": 1,
+   "at": 1.5
+  },
+  "volume": 0.4,
+  "fade_in": 1.5,
+  "fade_out": 0.08,
+  "media_start": 12,
+  "track": 7
+ },
+ {
+  "id": "sx-adhan",
+  "src": "assets/sfx/adhan.mp3",
+  "from": {
+   "scene": "adhan",
+   "line": 0,
+   "at": 0.8
+  },
+  "to": {
+   "scene": "adhan",
+   "edge": "end"
+  },
+  "volume": 0.7,
+  "fade_in": 2,
+  "fade_out": 2,
+  "media_start": 6,
+  "track": 8
+ },
+ {
+  "id": "sx-debris",
+  "src": "assets/sfx/debris.mp3",
+  "from": {
+   "scene": "adhan",
+   "line": 2,
+   "at": 2.8
+  },
+  "duration": 5,
+  "volume": 0.8
+ },
+ {
+  "id": "sx-wind2",
+  "src": "assets/sfx/wind.mp3",
+  "from": {
+   "scene": "dawn"
+  },
+  "to": {
+   "scene": "after",
+   "edge": "end"
+  },
+  "volume": 0.4,
+  "fade_in": 2,
+  "fade_out": 2,
+  "media_start": 20,
+  "track": 5
+ },
+ {
+  "id": "sx-howl",
+  "src": "assets/sfx/howl.mp3",
+  "from": {
+   "scene": "legend"
+  },
+  "to": {
+   "scene": "legend",
+   "edge": "end"
+  },
+  "volume": 0.45,
+  "fade_in": 1.5,
+  "fade_out": 2.5,
+  "track": 5
+ },
+ {
+  "id": "sx-drumhit",
+  "src": "assets/sfx/darbuka.mp3",
+  "from": {
+   "scene": "legend",
+   "line": 2,
+   "at": 1.95
+  },
+  "duration": 1.8,
+  "volume": 0.65,
+  "fade_out": 0.4,
+  "media_start": 0.6,
+  "track": 7
+ },
+ {
+  "id": "sx-whoosh3",
+  "src": "assets/sfx/whoosh.mp3",
+  "from": {
+   "scene": "legend",
+   "line": 2,
+   "edge": "end",
+   "at": 0.5
+  },
+  "duration": 3,
+  "volume": 0.6
+ },
+ {
+  "id": "mu-1",
+  "src": "assets/music/mystery-ancient-egypt.mp3",
+  "from": {
+   "scene": "ruin",
+   "line": 0,
+   "at": -1.0
+  },
+  "to": {
+   "scene": "hooves",
+   "line": 2,
+   "at": -0.9
+  },
+  "volume": 0.14,
+  "fade_in": 3,
+  "fade_out": 0.3,
+  "media_start": 2,
+  "track": 9
+ },
+ {
+  "id": "mu-2",
+  "src": "assets/music/mystery-ancient-egypt.mp3",
+  "from": {
+   "scene": "whisper",
+   "line": 2,
+   "at": -0.2
+  },
+  "to": {
+   "scene": "adhan",
+   "line": 1,
+   "at": 1.5
+  },
+  "volume": 0.11,
+  "fade_in": 2.5,
+  "fade_out": 0.1,
+  "media_start": 130,
+  "track": 9
+ },
+ {
+  "id": "mu-3",
+  "src": "assets/music/mystery-ancient-egypt.mp3",
+  "from": {
+   "scene": "dawn",
+   "at": 0.5
+  },
+  "to": {
+   "scene": "legend",
+   "edge": "end"
+  },
+  "volume": 0.14,
+  "fade_in": 4,
+  "fade_out": 4,
+  "media_start": 200,
+  "track": 9
+ }
+]

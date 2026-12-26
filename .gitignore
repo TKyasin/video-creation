@@ -1,0 +1,17 @@
+# installed packages
+node_modules/
+# tool caches and logs
+.hyperframes/
+__pycache__/
+*.pyc
+# build output (rendered videos and generated stills)
+**/renders/
+videos/*.mp4
+jinn-wedding/build/timeline.json
+jinn-wedding/build/*.png
+jinn-story/story.png
+# secrets
+.env
+.env.*
+*.key
+*.pem

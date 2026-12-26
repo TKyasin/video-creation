@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ml">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #05080F; }
+      #grain { position: absolute; inset: 0; z-index: 50; opacity: 0.09; mix-blend-mode: overlay; pointer-events: none; }
+      #vignette { position: absolute; inset: 0; z-index: 51; pointer-events: none;
+        background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.42) 100%); }
+      #captions { z-index: 60; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="255.31" data-width="1920" data-height="1080">
+      <div id="ruin" data-composition-id="ruin" data-composition-src="compositions/ruin.html" data-start="0.0" data-duration="19.79" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="kuwait" data-composition-id="kuwait" data-composition-src="compositions/kuwait.html" data-start="19.79" data-duration="17.51" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="noora" data-composition-id="noora" data-composition-src="compositions/noora.html" data-start="37.3" data-duration="18.766" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="call" data-composition-id="call" data-composition-src="compositions/call.html" data-start="56.066" data-duration="13.24" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="drive" data-composition-id="drive" data-composition-src="compositions/drive.html" data-start="69.306" data-duration="19.281" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="wedding" data-composition-id="wedding" data-composition-src="compositions/wedding.html" data-start="88.587" data-duration="18.53" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="signs" data-composition-id="signs" data-composition-src="compositions/signs.html" data-start="107.117" data-duration="16.865" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="hooves" data-composition-id="hooves" data-composition-src="compositions/hooves.html" data-start="123.982" data-duration="17.1" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="whisper" data-composition-id="whisper" data-composition-src="compositions/whisper.html" data-start="141.082" data-duration="18.32" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="adhan" data-composition-id="adhan" data-composition-src="compositions/adhan.html" data-start="159.402" data-duration="25.651" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="dawn" data-composition-id="dawn" data-composition-src="compositions/dawn.html" data-start="185.053" data-duration="20.602" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="after" data-composition-id="after" data-composition-src="compositions/after.html" data-start="205.655" data-duration="21.893" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="legend" data-composition-id="legend" data-composition-src="compositions/legend.html" data-start="227.548" data-duration="27.762" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <svg id="grain" viewBox="0 0 1920 1080" width="1920" height="1080" xmlns="http://www.w3.org/2000/svg">
+        <filter id="grain-f"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4"/>
+        <feColorMatrix type="saturate" values="0"/></filter>
+        <rect width="1920" height="1080" filter="url(#grain-f)"/>
+      </svg>
+      <div id="vignette"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html"
+        data-start="0" data-duration="255.31" data-track-index="2" data-track-kind="captions"
+        data-width="1920" data-height="1080"></div>
+      <audio id="vo0" class="clip" src="assets/voice/ruin_1.wav" data-start="2.0" data-duration="5.37" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo1" class="clip" src="assets/voice/ruin_2.wav" data-start="7.72" data-duration="4.19" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo2" class="clip" src="assets/voice/ruin_3.wav" data-start="12.26" data-duration="4.33" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo3" class="clip" src="assets/voice/kuwait_1.wav" data-start="20.39" data-duration="2.65" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo4" class="clip" src="assets/voice/kuwait_2.wav" data-start="23.39" data-duration="5.72" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo5" class="clip" src="assets/voice/kuwait_3.wav" data-start="29.46" data-duration="7.04" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo6" class="clip" src="assets/voice/noora_1.wav" data-start="37.9" data-duration="3.57" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo7" class="clip" src="assets/voice/noora_2.wav" data-start="41.82" data-duration="6.84" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo8" class="clip" src="assets/voice/noora_3.wav" data-start="49.01" data-duration="6.256" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo9" class="clip" src="assets/voice/call_1.wav" data-start="57.066" data-duration="2.98" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo10" class="clip" src="assets/voice/call_2.wav" data-start="60.396" data-duration="2.63" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo11" class="clip" src="assets/voice/call_3.wav" data-start="63.376" data-duration="5.13" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo12" class="clip" src="assets/voice/drive_1.wav" data-start="69.906" data-duration="4.284" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo13" class="clip" src="assets/voice/drive_2.wav" data-start="74.54" data-duration="5.522" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo14" class="clip" src="assets/voice/drive_3.wav" data-start="80.412" data-duration="7.175" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo15" class="clip" src="assets/voice/wedding_1.wav" data-start="90.187" data-duration="4.484" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo16" class="clip" src="assets/voice/wedding_2.wav" data-start="95.021" data-duration="6.698" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo17" class="clip" src="assets/voice/wedding_3.wav" data-start="102.069" data-duration="4.048" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo18" class="clip" src="assets/voice/signs_1.wav" data-start="107.717" data-duration="3.571" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo19" class="clip" src="assets/voice/signs_2.wav" data-start="111.638" data-duration="5.183" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo20" class="clip" src="assets/voice/signs_3.wav" data-start="117.171" data-duration="6.011" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo21" class="clip" src="assets/voice/hooves_1.wav" data-start="124.582" data-duration="4.32" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo22" class="clip" src="assets/voice/hooves_2.wav" data-start="129.252" data-duration="7.72" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo23" class="clip" src="assets/voice/hooves_3.wav" data-start="137.322" data-duration="2.36" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo24" class="clip" src="assets/voice/whisper_1.wav" data-start="141.682" data-duration="5.36" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo25" class="clip" src="assets/voice/whisper_2.wav" data-start="147.392" data-duration="5.1" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo26" class="clip" src="assets/voice/whisper_3.wav" data-start="152.842" data-duration="5.76" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo27" class="clip" src="assets/voice/adhan_1.wav" data-start="160.002" data-duration="8.24" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo28" class="clip" src="assets/voice/adhan_2.wav" data-start="168.592" data-duration="6.851" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo29" class="clip" src="assets/voice/adhan_3.wav" data-start="175.793" data-duration="8.06" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo30" class="clip" src="assets/voice/dawn_1.wav" data-start="186.053" data-duration="4.76" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo31" class="clip" src="assets/voice/dawn_2.wav" data-start="191.163" data-duration="6.571" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo32" class="clip" src="assets/voice/dawn_3.wav" data-start="198.084" data-duration="6.571" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo33" class="clip" src="assets/voice/after_1.wav" data-start="206.255" data-duration="6.891" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo34" class="clip" src="assets/voice/after_2.wav" data-start="213.496" data-duration="6.691" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo35" class="clip" src="assets/voice/after_3.wav" data-start="220.537" data-duration="6.211" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo36" class="clip" src="assets/voice/legend_1.wav" data-start="228.148" data-duration="5.611" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo37" class="clip" src="assets/voice/legend_2.wav" data-start="234.109" data-duration="5.44" data-track-index="4" data-volume="1"></audio>
+      <audio id="vo38" class="clip" src="assets/voice/legend_3.wav" data-start="239.899" data-duration="10.411" data-track-index="4" data-volume="1"></audio>
+      <audio id="sx-wind1" class="clip" src="assets/sfx/wind.mp3" data-start="0.0" data-volume="0.45" data-track-index="5" data-duration="37.3" data-fade-in="1.5" data-fade-out="2"></audio>
+      <audio id="sx-door" class="clip" src="assets/sfx/door.mp3" data-start="0.15" data-volume="0.9" data-track-index="6" data-duration="4" data-fade-out="1"></audio>
+      <audio id="sx-whoosh1" class="clip" src="assets/sfx/whoosh.mp3" data-start="16.59" data-volume="0.6" data-track-index="6" data-duration="3"></audio>
+      <audio id="sx-bendir1" class="clip" src="assets/sfx/bendir.mp3" data-start="37.3" data-volume="0.55" data-track-index="7" data-duration="18.766" data-fade-in="0.8" data-fade-out="1.2"></audio>
+      <audio id="sx-clock" class="clip" src="assets/sfx/clock.mp3" data-start="56.066" data-volume="0.35" data-track-index="5" data-duration="5.9" data-fade-out="1.5"></audio>
+      <audio id="sx-phone" class="clip" src="assets/sfx/phone.mp3" data-start="56.816" data-volume="0.85" data-track-index="6" data-duration="3.28" data-fade-out="0.15"></audio>
+      <audio id="sx-car" class="clip" src="assets/sfx/car.mp3" data-start="69.306" data-volume="0.55" data-track-index="5" data-duration="19.281" data-fade-in="1" data-fade-out="1.5" data-media-start="8"></audio>
+      <audio id="sx-whoosh2" class="clip" src="assets/sfx/whoosh.mp3" data-start="88.887" data-volume="0.7" data-track-index="6" data-duration="3"></audio>
+      <audio id="sx-darbuka" class="clip" src="assets/sfx/darbuka-loop.mp3" data-start="102.919" data-volume="0.6" data-track-index="7" data-duration="33.503" data-fade-out="0.1"></audio>
+      <audio id="sx-heart" class="clip" src="assets/sfx/heartbeat.mp3" data-start="136.822" data-volume="0.75" data-track-index="5" data-duration="16.02" data-fade-out="1"></audio>
+      <audio id="sx-bendir2" class="clip" src="assets/sfx/bendir.mp3" data-start="152.642" data-volume="0.4" data-track-index="7" data-duration="17.45" data-fade-in="1.5" data-fade-out="0.08" data-media-start="12"></audio>
+      <audio id="sx-adhan" class="clip" src="assets/sfx/adhan.mp3" data-start="160.802" data-volume="0.7" data-track-index="8" data-duration="24.251" data-fade-in="2" data-fade-out="2" data-media-start="6"></audio>
+      <audio id="sx-debris" class="clip" src="assets/sfx/debris.mp3" data-start="178.593" data-volume="0.8" data-track-index="6" data-duration="5"></audio>
+      <audio id="sx-wind2" class="clip" src="assets/sfx/wind.mp3" data-start="185.053" data-volume="0.4" data-track-index="5" data-duration="42.495" data-fade-in="2" data-fade-out="2" data-media-start="20"></audio>
+      <audio id="sx-howl" class="clip" src="assets/sfx/howl.mp3" data-start="227.548" data-volume="0.45" data-track-index="5" data-duration="27.762" data-fade-in="1.5" data-fade-out="2.5"></audio>
+      <audio id="sx-drumhit" class="clip" src="assets/sfx/darbuka.mp3" data-start="241.849" data-volume="0.65" data-track-index="7" data-duration="1.8" data-fade-out="0.4" data-media-start="0.6"></audio>
+      <audio id="sx-whoosh3" class="clip" src="assets/sfx/whoosh.mp3" data-start="250.81" data-volume="0.6" data-track-index="6" data-duration="3"></audio>
+      <audio id="mu-1" class="clip" src="assets/music/mystery-ancient-egypt.mp3" data-start="1.0" data-volume="0.14" data-track-index="9" data-duration="135.422" data-fade-in="3" data-fade-out="0.3" data-media-start="2"></audio>
+      <audio id="mu-2" class="clip" src="assets/music/mystery-ancient-egypt.mp3" data-start="152.642" data-volume="0.11" data-track-index="9" data-duration="17.45" data-fade-in="2.5" data-fade-out="0.1" data-media-start="130"></audio>
+      <audio id="mu-3" class="clip" src="assets/music/mystery-ancient-egypt.mp3" data-start="185.553" data-volume="0.14" data-track-index="9" data-duration="69.757" data-fade-in="4" data-fade-out="4" data-media-start="200"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.set({}, {}, 255.31);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
